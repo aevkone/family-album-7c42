@@ -1141,6 +1141,21 @@ html:not(.readonly) .ro-only{display:none!important}
 #page .tree-sec .tree .card{stroke-width:2.4}
 #page .first-anc{scroll-margin:20px}
 #page .memo button{margin-top:auto}
+#page .faces-rows{position:relative;padding-inline:34px;margin:6px auto 24px;max-width:1180px;box-sizing:border-box}
+#page .faces-row{overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;mask-image:none;-webkit-mask-image:none}
+#page .faces-row::-webkit-scrollbar{display:none}
+#page .face-track{animation:none;padding:9px 5px}
+#page .face{scroll-snap-align:start;align-content:start;line-height:1.24;border-radius:1px;font-family:var(--serif);font-weight:500;gap:6px}
+#page .face-ph{display:grid;place-items:center;box-sizing:border-box;border:1px solid var(--gold);background:#19362f;color:#f6dfa6;font:600 1.65rem var(--serif);outline:1px solid #d5b67299;outline-offset:-5px}
+#page .face:nth-child(3n+2) .face-ph{background:#613333}
+#page .face:nth-child(3n+3) .face-ph{background:#29394d}
+#page .face-sur{color:var(--accent)}
+#page .face-n{gap:4px}
+#page .face-name{font-size:1.08rem}
+#page .face-shift{position:absolute;top:50%;transform:translateY(-50%);background:var(--card);border:1px solid var(--rule);padding:0;width:32px;min-height:48px;color:var(--accent);font:26px/1 var(--serif);border-radius:16px;z-index:1}
+#page .face-shift:first-child{left:0}
+#page .face-shift:last-child{right:0}
+#page .face-shift:disabled{opacity:.42}
 </style></head><body>
 
 <div class="page play" id="page">
@@ -1194,8 +1209,8 @@ html:not(.readonly) .ro-only{display:none!important}
 </div>
 
 <main id="main">
-<section class="faces" id="faces" aria-label="Поиск и дополнения">
-  <div class="invite"><div class="inv-card ro-only">
+<section class="faces" id="faces" aria-label="Лица нашего рода и поиск">
+  <div class="faces-rows" role="group" aria-label="Лица нашего рода"><button class="face-shift" aria-label="Предыдущие родственники">‹</button><div class="faces-row"><div class="face-track"><button type="button" class="face" data-person="darina"><span class="face-ph" aria-hidden="true">ДК</span><span class="face-n"><span class="face-sur">Крымова</span><span class="face-name">Дарина</span></span></button><button type="button" class="face" data-person="gleb"><span class="face-ph" aria-hidden="true">ГК</span><span class="face-n"><span class="face-sur">Крымов</span><span class="face-name">Глеб</span></span></button><button type="button" class="face" data-person="igor"><span class="face-ph" aria-hidden="true">ИЛ</span><span class="face-n"><span class="face-sur">Литусов</span><span class="face-name">Игорь</span></span></button><button type="button" class="face" data-person="tatiana"><span class="face-ph" aria-hidden="true">ТЗ</span><span class="face-n"><span class="face-sur">Затравина</span><span class="face-name">Татьяна</span></span></button><button type="button" class="face" data-person="lyuda"><span class="face-ph" aria-hidden="true">ЛЛ</span><span class="face-n"><span class="face-sur">Литусова</span><span class="face-name">Людмила</span></span></button><button type="button" class="face" data-person="larisa"><span class="face-ph" aria-hidden="true">Л</span><span class="face-n"><span class="face-sur">Сестра Игоря</span><span class="face-name">Лариса</span></span></button><button type="button" class="face" data-person="alex"><span class="face-ph" aria-hidden="true">АК</span><span class="face-n"><span class="face-sur">Казаков</span><span class="face-name">Александр</span></span></button><button type="button" class="face" data-person="lidia"><span class="face-ph" aria-hidden="true">ЛК</span><span class="face-n"><span class="face-sur">Казакова</span><span class="face-name">Лидия</span></span></button><button type="button" class="face" data-person="nikolai"><span class="face-ph" aria-hidden="true">НК</span><span class="face-n"><span class="face-sur">Казаков</span><span class="face-name">Николай</span></span></button><button type="button" class="face" data-person="ninaK"><span class="face-ph" aria-hidden="true">НК</span><span class="face-n"><span class="face-sur">Казакова</span><span class="face-name">Нина</span></span></button><button type="button" class="face" data-person="pavel"><span class="face-ph" aria-hidden="true">ПК</span><span class="face-n"><span class="face-sur">Казаков</span><span class="face-name">Павел</span></span></button><button type="button" class="face" data-person="vasily"><span class="face-ph" aria-hidden="true">ВБ</span><span class="face-n"><span class="face-sur">Балашов</span><span class="face-name">Василий</span></span></button><button type="button" class="face" data-person="ninaB"><span class="face-ph" aria-hidden="true">НБ</span><span class="face-n"><span class="face-sur">Балашова</span><span class="face-name">Нина</span></span></button><button type="button" class="face" data-person="nikandr"><span class="face-ph" aria-hidden="true">НА</span><span class="face-n"><span class="face-sur">Арлянский</span><span class="face-name">Никандр</span></span></button><button type="button" class="face" data-person="eliza"><span class="face-ph" aria-hidden="true">ЕА</span><span class="face-n"><span class="face-sur">Арлянская</span><span class="face-name">Елизавета</span></span></button></div></div><button class="face-shift" aria-label="Следующие родственники">›</button></div><div class="invite"><div class="inv-card ro-only">
       <p class="inv-title"><span aria-hidden="true">✦</span> Как дополнить древо</p>
       <p class="inv-text">Сайт открыт только для просмотра. Годы, имена, фото, воспоминания и документы присылайте тому, кто прислал вам ссылку, — их внесут в древо.</p>
     </div>
@@ -2352,6 +2367,14 @@ const find=$('findInput');
 document.querySelector('.lookup').onclick=()=>setTimeout(()=>find.focus({preventScroll:true}),450);
 document.querySelectorAll('a[href="#tree"]').forEach(a=>a.addEventListener('click',()=>{if(innerWidth<850)setTimeout(()=>familyLineFirst('darina'),500)}));
 if(document.fonts)document.fonts.ready.then(()=>FamilyTree.fit($('canvas').querySelector('svg')));
+})();
+(()=>{
+ const gallery=document.querySelector('.faces-row'),[prev,next]=document.querySelectorAll('.face-shift');
+ gallery.querySelectorAll('.face').forEach(btn=>btn.onclick=()=>window.familyOpen(btn.dataset.person));
+ function edges(){prev.disabled=gallery.scrollLeft<2;next.disabled=gallery.scrollLeft+gallery.clientWidth>=gallery.scrollWidth-2}
+ function turn(dir){const w=gallery.querySelector('.face').offsetWidth+12;gallery.scrollBy({left:dir*w*Math.max(1,Math.floor(gallery.clientWidth/w)),behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'})}
+ prev.onclick=()=>turn(-1);next.onclick=()=>turn(1);
+ gallery.addEventListener('scroll',edges,{passive:true});window.addEventListener('resize',edges);edges();
 })();
 </script><script>// Тур по сайту: запускается сам при первом визите, повторяется кнопкой «Как пользоваться сайтом».
 
