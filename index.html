@@ -1975,11 +1975,11 @@ html:not(.readonly) .ro-only{display:none!important}
     var note = $('lineNote');
     if (note) {
       note.hidden = !(depth + down);
-      var P = (window.FAMILY_PEOPLE || {})[top] || {}, parts = [];
-      if (depth) parts.push(depth + ' ' + ru(depth, 'поколение', 'поколения', 'поколений') + ' предков, самый ранний — ' + ((P.sur ? P.sur + ' ' : '') + (P.name || '')).trim());
+      var parts = [];
+      if (depth) parts.push(depth + ' ' + ru(depth, 'поколение', 'поколения', 'поколений') + ' предков');
       if (down) parts.push(down + ' ' + ru(down, 'поколение', 'поколения', 'поколений') + ' потомков');
       var ME = (window.FAMILY_PEOPLE || {})[pid] || {};
-      note.querySelector('span').textContent = 'Линия: ' + ((ME.sur ? ME.sur + ' ' : '') + (ME.name || '')).trim() + ' — ' + parts.join('; ');
+      note.querySelector('span').textContent = ((ME.sur ? ME.sur + ' ' : '') + (ME.name || '')).trim() + ' — ' + parts.join(', ');
     }
   }
 
